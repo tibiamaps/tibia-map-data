@@ -1,7 +1,7 @@
 {
 	"private": true,
 	"devDependencies": {
-		"canvas": "^3.2.3",
+		"canvas": "^3.2.4",
 		"imagemin-cli": "^8.0.0",
 		"jsesc": "^3.1.0",
 		"tibia-count-walkable-tiles": "*",
